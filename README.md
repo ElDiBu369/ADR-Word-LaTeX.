@@ -8,13 +8,13 @@ The study separates the experience of authors, perceived document attributes and
 
 ## Access and confidentiality
 
-Access to the private repository is available on request to the corresponding author. Please include your GitHub username and the purpose of the request. Contact the author through the correspondence details in the manuscript.
+This repository is public and contains the English analysis notebook, supporting files, and documentation. The pseudonymised analysis workbook is provided separately and is not included here. Researchers may request access to it from the corresponding author using the contact details in the manuscript, subject to the study’s confidentiality conditions. The original questionnaires, classroom allocation register, individual review decisions, grades, rubrics, and revision logs are not included. Do not commit participant responses, identifying information, executed notebooks, or outputs produced from restricted data.
 
 The repository contains code only. Access to the pseudonymised analysis workbook requires a separate request and is subject to the confidentiality conditions of the study. The original questionnaires, allocation register, individual review decisions, grades, rubrics and revision logs are excluded. Never commit response files, identifying details, executed notebooks or results from a restricted session.
 
 ## Run the analysis
 
-1. Open `ADR_analysis.ipynb` in Google Colab or a local Jupyter session. Use an environment authorised for the study data.
+1. Open `ADR_Word_LaTeX_EN.ipynb` in Google Colab or a local Jupyter session.
 2. Leave `INPUT_MODE = "workbook"`. In Colab, choose the authorised copy of `LaText_Bases_Analisis.xlsx` when prompted. For a local session, put it in `private/` next to the notebook. The workbook must contain I1, I2, I3 and I1_I2.
 3. Start with a fresh runtime and run the cells in order. The notebook checks group sizes, paired records, scale ranges, estimates and exported files. Assertions refer to this cohort.
 4. Retrieve `ADR_Results.zip`. Keep the archive in the authorised environment. Clear all notebook outputs before saving any changes to the code.
